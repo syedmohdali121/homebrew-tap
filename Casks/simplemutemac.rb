@@ -1,6 +1,6 @@
 cask "simplemutemac" do
-  version "1.2.0,17"
-  sha256 "2892a0e1e833ec61642c159a87eb4ef184a700ed463cbeacc29a9f9718ff17d8"
+  version "1.3.0,18"
+  sha256 "4cf25863a960f30ba4366894c6d83b43191b6c61e70b2b8a37647c7f3af41779"
 
   url "https://github.com/syedmohdali121/SimpleMuteMac/releases/download/v#{version.csv.first}/SimpleMuteMac-#{version.csv.first}-#{version.csv.second}.dmg"
   name "SimpleMuteMac"
